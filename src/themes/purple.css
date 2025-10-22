@@ -1,0 +1,15 @@
+:root {
+  --primary-color: #b388ff;
+  --accent-color: #d1b3ff;
+  --bg-color: #fff;
+  --card-bg: #fff;
+  --text-color: #333;
+  --text-muted: #777;
+}
+
+.dark {
+  --bg-color: #1a1626;
+  --card-bg: #26203b;
+  --text-color: #f8f8f8;
+  --text-muted: #aaa;
+}

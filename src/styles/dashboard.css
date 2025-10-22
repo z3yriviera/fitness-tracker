@@ -1,0 +1,9 @@
+.dashboard-page { padding: 24px; }
+.dashboard-title { color: var(--primary-color); font-weight: 600; margin-bottom: 16px; }
+.kpi-card, .chart-card, .mini-card { border-radius: 16px !important; background-color: var(--card-bg) !important; box-shadow: 0 6px 16px rgba(255,128,171,0.12); }
+.kpi-card .ant-statistic-title { color: var(--text-muted); }
+.kpi-card .ant-statistic-content { color: var(--text-color); font-weight: 700; font-size: 22px; }
+.kpi-sub { margin-top: 8px; border-radius: 999px; }
+.mini-card { text-align: center; padding: 14px 8px; }
+.mini-title { color: var(--text-muted); font-size: 14px; }
+.mini-value { color: var(--text-color); font-size: 22px; font-weight: 700; margin-top: 4px; }

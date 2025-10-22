@@ -1,0 +1,59 @@
+.statusbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: var(--card-bg);
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 12px 20px;
+  gap: 10px;
+  flex-wrap: wrap;
+  transition: background 0.3s ease;
+}
+
+.status-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 160px;
+}
+
+.status-text {
+  font-size: 14px;
+  color: var(--text-color);
+  display: flex;
+  gap: 3px;
+  font-weight: 500;
+}
+
+.ant-progress {
+  width: 100%;
+  transition: all 0.4s ease;
+}
+
+.animated-statusbar {
+  animation: fadeInUp 0.6s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 700px) {
+  .statusbar {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .status-item {
+    width: 100%;
+    max-width: 240px;
+  }
+}

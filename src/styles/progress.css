@@ -1,0 +1,2 @@
+.progress-page { padding: 30px; }
+.progress-card { border-radius: 16px !important; background: var(--card-bg) !important; box-shadow: 0 6px 16px rgba(255,128,171,0.12); }

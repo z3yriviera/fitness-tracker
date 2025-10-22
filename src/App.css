@@ -1,0 +1,26 @@
+:root {
+  --primary-color: #ff80ab;
+  --accent-color: #ffa6c9;
+  --bg-color: #fff;
+  --card-bg: #fff;
+  --text-color: #333;
+  --text-muted: #777;
+}
+body { margin: 0; font-family: "Inter", sans-serif; background-color: var(--bg-color); }
+.dark {
+  --bg-color: #1b1824;
+  --card-bg: #2a2236;
+  --text-color: #f8f8f8;
+  --text-muted: #aaa;
+}
+
+.ant-btn-primary {
+  background-color: var(--primary-color) !important;
+  border: none !important;
+}
+.ant-btn-primary:hover {
+  background-color: var(--accent-color) !important;
+}
+a, .ant-menu-item a {
+  color: var(--text-color) !important;
+}

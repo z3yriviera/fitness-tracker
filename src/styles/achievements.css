@@ -1,0 +1,8 @@
+.ach-page { padding: 30px; }
+.ach-card { border-radius: 16px !important; background: var(--card-bg) !important; box-shadow: 0 6px 16px rgba(255,128,171,0.12); text-align: center; }
+.ach-icon { font-size: 38px; color: var(--primary-color); }
+.ach-title { font-weight: 700; color: var(--text-color); margin-top: 8px; }
+.ach-desc { color: var(--text-muted); margin-bottom: 10px; }
+.goal-row { display: grid; grid-template-columns: 200px 1fr; gap: 14px; align-items: center; margin-bottom: 12px; }
+.goal-label { color: var(--text-color); }
+.earned { border: 2px solid var(--primary-color); }

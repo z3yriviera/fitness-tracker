@@ -1,0 +1,3 @@
+.nutrition-page { padding: 30px; }
+.nutrition-card { border-radius: 16px !important; background: var(--card-bg) !important; box-shadow: 0 6px 16px rgba(255,128,171,0.12); }
+.save-btn { width: 100%; background-color: var(--primary-color); border: none; height: 42px; font-weight: 600; border-radius: 8px; }

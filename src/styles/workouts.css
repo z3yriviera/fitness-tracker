@@ -1,0 +1,4 @@
+.workouts-page { padding: 30px; }
+.workouts-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.workouts-header h2 { color: var(--primary-color); font-weight: 600; }
+.save-btn { width: 100%; background-color: var(--primary-color); border: none; height: 42px; font-weight: 600; border-radius: 8px; }
